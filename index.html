@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Innovodent Dental Clinic, Sanda Khurd, Lahore</title>
+<meta name="description" content="Innovodent Dental Clinic, Dr Talal & Associates. Implants, root canal treatment, braces, fillings and scaling in Sanda Khurd, Lahore. Call to book.">
+<meta property="og:title" content="Innovodent Dental Clinic, Sanda Khurd, Lahore">
+<meta property="og:description" content="Dr Talal & Associates. Rated 4.9 out of 5 by more than 200 patients on Google.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&family=Noto+Nastaliq+Urdu:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0E3B38;
+  --ink-soft:#3F625F;
+  --enamel:#FBFDFC;
+  --mint:#DCF0E8;
+  --mint-deep:#BFE3D6;
+  --gold:#E9A93A;
+  --line:#CFE2DB;
+  --display:"Bricolage Grotesque","Figtree",system-ui,sans-serif;
+  --body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--enamel);color:var(--ink);font-family:var(--body);font-size:1.0625rem;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+
+/* demo notice */
+.notice{background:var(--ink);color:#E6F4EF;font-size:.875rem;text-align:center;padding:9px 16px}
+.notice a{color:#fff;font-weight:600}
+
+/* header */
+header.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand svg{width:40px;height:40px;flex:none}
+.brand b{font-family:var(--display);font-weight:800;font-size:1.3rem;letter-spacing:-.02em;display:block;line-height:1.1}
+.brand span{font-size:.85rem;color:var(--ink-soft)}
+nav.links{display:flex;gap:28px;align-items:center}
+nav.links a{text-decoration:none;font-weight:600;font-size:.98rem}
+nav.links a:hover{text-decoration:underline;text-underline-offset:5px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:999px;border:2px solid var(--ink);font-size:1rem;cursor:pointer;font-family:var(--body)}
+.btn:hover{background:#0A2E2C}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.ghost:hover{background:var(--mint)}
+.btn svg{width:18px;height:18px}
+@media (max-width:760px){nav.links{display:none}}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:40px 0 72px}
+.hero h1{font-family:var(--display);font-weight:800;font-size:clamp(2.5rem,5.6vw,4.4rem);line-height:.98;letter-spacing:-.035em;margin:0 0 22px}
+.hero p.lead{font-size:1.2rem;color:var(--ink-soft);max-width:34ch;margin:0 0 30px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.urdu{font-family:"Noto Nastaliq Urdu",serif;direction:rtl;font-size:1.35rem;line-height:2.2;color:var(--ink-soft);margin:26px 0 0;text-align:left}
+.smile{position:relative;aspect-ratio:1/1;background:var(--mint);border-radius:50% 50% 46% 54%/55% 48% 52% 45%;display:grid;place-items:center;overflow:hidden}
+.smile svg{width:104%;height:auto;margin-top:-4%}
+.tooth{transform-box:fill-box;transform-origin:center;animation:pop .5s cubic-bezier(.2,.9,.3,1.3) both}
+@keyframes pop{from{transform:scale(0) translateY(10px);opacity:0}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){.tooth{animation:none}html{scroll-behavior:auto}}
+@media (max-width:860px){.hero{grid-template-columns:1fr;gap:32px;padding:16px 0 56px}.smile{max-width:420px;width:100%;margin:0 auto;order:-1}}
+
+/* rating band */
+.rating{background:var(--ink);color:#fff}
+.rating .wrap{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:28px;padding-top:34px;padding-bottom:34px}
+@media (max-width:860px){.rating .wrap{grid-template-columns:1fr;gap:16px}.rating .btn{justify-self:start}}
+.stars{display:flex;gap:4px}
+.stars svg{width:26px;height:26px;fill:var(--gold)}
+.rating strong{font-family:var(--display);font-size:clamp(1.5rem,3.4vw,2.2rem);font-weight:700;letter-spacing:-.02em;line-height:1.15}
+.rating small{display:block;color:#B9D8CF;font-size:.95rem;margin-top:4px;font-family:var(--body);font-weight:400;letter-spacing:0}
+
+/* sections */
+section.block{padding:84px 0}
+h2{font-family:var(--display);font-weight:800;font-size:clamp(1.9rem,4vw,2.9rem);letter-spacing:-.03em;line-height:1.05;margin:0 0 14px}
+.sub{color:var(--ink-soft);max-width:52ch;margin:0 0 40px}
+
+/* treatments */
+.treat{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.treat li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:24px;padding:22px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.treat h3{font-family:var(--display);font-weight:700;font-size:1.45rem;letter-spacing:-.02em;margin:0}
+.treat p{margin:0;color:var(--ink-soft)}
+@media (max-width:640px){.treat li{grid-template-columns:1fr;gap:6px}}
+
+/* dentist */
+.doc{background:var(--mint)}
+.doc .wrap{display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:center}
+.badge{width:168px;height:168px;border-radius:50%;background:var(--enamel);display:grid;place-items:center;border:2px solid var(--ink)}
+.badge svg{width:84px;height:84px}
+.doc h2{margin-bottom:6px}
+.creds{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0;padding:0;list-style:none}
+.creds li{background:var(--enamel);border:1.5px solid var(--ink);border-radius:999px;padding:6px 14px;font-weight:600;font-size:.95rem}
+@media (max-width:640px){.doc .wrap{grid-template-columns:1fr;gap:24px}.badge{width:120px;height:120px}.badge svg{width:60px;height:60px}}
+
+/* visit */
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.card{border:2px solid var(--ink);border-radius:22px;padding:30px}
+.card h3{font-family:var(--display);font-size:1.4rem;margin:0 0 6px;letter-spacing:-.02em}
+dl{margin:0}
+dt{font-weight:700;margin-top:22px}
+dd{margin:4px 0 0;color:var(--ink-soft)}
+dd a{font-weight:600;color:var(--ink)}
+label{display:block;font-weight:600;margin:16px 0 6px;font-size:.98rem}
+input,select{width:100%;font:inherit;padding:13px 14px;border:1.5px solid var(--ink-soft);border-radius:12px;background:#fff;color:var(--ink)}
+input:focus,select:focus{outline:3px solid var(--gold);outline-offset:1px;border-color:var(--ink)}
+form .btn{margin-top:22px;width:100%;justify-content:center}
+.hint{font-size:.9rem;color:var(--ink-soft);margin:12px 0 0}
+@media (max-width:860px){.visit{grid-template-columns:1fr;gap:28px}}
+
+footer{border-top:1px solid var(--line);padding:30px 0 96px;color:var(--ink-soft);font-size:.95rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer a{font-weight:600;color:var(--ink)}
+
+/* mobile call bar */
+.callbar{position:fixed;left:12px;right:12px;bottom:12px;display:none;z-index:5}
+.callbar .btn{width:100%;justify-content:center;box-shadow:0 10px 30px rgba(14,59,56,.28)}
+@media (max-width:760px){.callbar{display:block}}
+</style>
+</head>
+<body>
+
+<div class="notice">Concept website made for Innovodent by <a href="https://pixolabsolutions.com">PixoLab Solutions</a>. It is a preview, not the clinic's official site.</div>
+
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="#top" aria-label="Innovodent Dental Clinic, home">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#0E3B38"/><path d="M13 11c2.4-1.3 4.6.6 7 .6s4.600-1.900 7-.6c3.200 1.700 3 6.300 1.700 10.400-1 3.200-1.300 8.100-3.400 8.100-2 0-1.600-6-5.300-6s-3.300 6-5.300 6c-2.100 0-2.400-4.900-3.400-8.100C10 17.300 9.800 12.700 13 11z" fill="#DCF0E8"/></svg>
+      <div><b>Innovodent</b><span>Dr Talal &amp; Associates</span></div>
+    </a>
+    <nav class="links" aria-label="Main">
+      <a href="#treatments">Treatments</a>
+      <a href="#dentist">Your dentist</a>
+      <a href="#visit">Visit us</a>
+      <a class="btn" href="tel:+923188421992">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.900v3a2 2 0 0 1-2.200 2 19.800 19.800 0 0 1-8.600-3.100 19.500 19.500 0 0 1-6-6A19.800 19.800 0 0 1 2.100 4.200 2 2 0 0 1 4.100 2h3a2 2 0 0 1 2 1.700c.1 1 .4 1.900.7 2.800a2 2 0 0 1-.5 2.100L8.100 9.900a16 16 0 0 0 6 6l1.300-1.300a2 2 0 0 1 2.100-.4c.9.300 1.800.6 2.800.7a2 2 0 0 1 1.700 2z"/></svg>
+        Call the clinic
+      </a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <div class="hero">
+      <div>
+        <h1>The dentist Sanda Khurd keeps recommending.</h1>
+        <p class="lead">Implants, root canals, braces and everyday check-ups, a short walk from home on Service Road.</p>
+        <div class="cta">
+          <a class="btn" href="#visit">Book an appointment</a>
+          <a class="btn ghost" href="#treatments">See treatments</a>
+        </div>
+        <p class="urdu" lang="ur">دانتوں کا مکمل علاج، آپ کے اپنے علاقے میں</p>
+      </div>
+      <div class="smile" role="img" aria-label="Illustration of a bright, even smile">
+        <svg viewBox="0 0 400 300">
+          <path d="M40 92 Q200 268 360 92" fill="none" stroke="#0E3B38" stroke-width="10" stroke-linecap="round"/>
+          <g fill="#FBFDFC" stroke="#0E3B38" stroke-width="5" stroke-linejoin="round">
+            <rect class="tooth" style="animation-delay:.10s" x="62"  y="104" width="38" height="46" rx="13" transform="rotate(38 81 127)"/>
+            <rect class="tooth" style="animation-delay:.18s" x="100" y="134" width="40" height="52" rx="14" transform="rotate(26 120 160)"/>
+            <rect class="tooth" style="animation-delay:.26s" x="142" y="154" width="42" height="58" rx="15" transform="rotate(11 163 183)"/>
+            <rect class="tooth" style="animation-delay:.34s" x="179" y="160" width="42" height="60" rx="15"/>
+            <rect class="tooth" style="animation-delay:.42s" x="216" y="154" width="42" height="58" rx="15" transform="rotate(-11 237 183)"/>
+            <rect class="tooth" style="animation-delay:.50s" x="260" y="134" width="40" height="52" rx="14" transform="rotate(-26 280 160)"/>
+            <rect class="tooth" style="animation-delay:.58s" x="300" y="104" width="38" height="46" rx="13" transform="rotate(-38 319 127)"/>
+          </g>
+          <g class="tooth" style="animation-delay:.9s">
+            <path d="M318 44l6 14 14 6-14 6-6 14-6-14-14-6 14-6z" fill="#E9A93A"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </main>
+</div>
+
+<section class="rating" aria-label="Patient rating">
+  <div class="wrap">
+    <div>
+      <div class="stars" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M12 2l3 6.600 7.200.8-5.400 4.900 1.500 7.100L12 17.800 5.700 21.400l1.500-7.100L1.800 9.400 9 8.600z"/></svg>
+        <svg viewBox="0 0 24 24"><path d="M12 2l3 6.600 7.200.8-5.400 4.900 1.500 7.100L12 17.800 5.700 21.400l1.500-7.100L1.800 9.400 9 8.600z"/></svg>
+        <svg viewBox="0 0 24 24"><path d="M12 2l3 6.600 7.200.8-5.400 4.900 1.500 7.100L12 17.800 5.700 21.400l1.500-7.100L1.800 9.400 9 8.600z"/></svg>
+        <svg viewBox="0 0 24 24"><path d="M12 2l3 6.600 7.200.8-5.400 4.900 1.500 7.100L12 17.800 5.700 21.400l1.500-7.100L1.800 9.400 9 8.600z"/></svg>
+        <svg viewBox="0 0 24 24"><path d="M12 2l3 6.600 7.200.8-5.400 4.900 1.500 7.100L12 17.800 5.700 21.400l1.500-7.100L1.800 9.400 9 8.600z"/></svg>
+      </div>
+    </div>
+    <strong>Rated 4.9 out of 5 by more than 200 patients<small>Based on the clinic's public Google reviews</small></strong>
+    <a class="btn" style="background:#fff;color:var(--ink);border-color:#fff" href="https://www.google.com/maps/search/?api=1&query=Innovodent+dental+clinic+Dr+Talal+%26+associates+Lahore" target="_blank" rel="noopener">Read the reviews</a>
+  </div>
+</section>
+
+<section class="block" id="treatments">
+  <div class="wrap">
+    <h2>What we treat</h2>
+    <p class="sub">Most visits start with a check-up. From there we explain what your teeth need and what it will take, before any work begins.</p>
+    <ul class="treat">
+      <li><h3>Dental implants</h3><p>A fixed replacement for a missing tooth that looks and works like your own.</p></li>
+      <li><h3>Root canal treatment</h3><p>Stops the pain of an infected tooth and saves it from being removed.</p></li>
+      <li><h3>Fixed braces</h3><p>Straightens crowded or uneven teeth for children, teenagers and adults.</p></li>
+      <li><h3>Tooth fillings</h3><p>Repairs cavities early, before they turn into bigger problems.</p></li>
+      <li><h3>Scaling and cleaning</h3><p>Removes the build-up brushing can't reach and keeps gums healthy.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="block doc" id="dentist">
+  <div class="wrap">
+    <div class="badge" aria-hidden="true">
+      <svg viewBox="0 0 40 40"><path d="M13 9c2.400-1.300 4.600.6 7 .6S24.600 7.700 27 9c3.200 1.700 3 6.300 1.700 10.400-1 3.200-1.300 9.600-3.400 9.600-2 0-1.600-7-5.300-7s-3.300 7-5.300 7c-2.100 0-2.400-6.400-3.400-9.600C10 15.300 9.800 10.700 13 9z" fill="none" stroke="#0E3B38" stroke-width="2.200" stroke-linejoin="round"/></svg>
+    </div>
+    <div>
+      <h2>Dr. Talal Ahmed</h2>
+      <p style="margin:0;color:var(--ink-soft);max-width:54ch">Dr. Talal leads the team at Innovodent and sees patients for everything from a first check-up to implants and braces.</p>
+      <ul class="creds">
+        <li>BDS</li>
+        <li>MPhil</li>
+        <li>PMDC verified</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="visit">
+  <div class="wrap">
+    <h2>Visit the clinic</h2>
+    <p class="sub">Call ahead or send a request and the clinic will confirm a time with you.</p>
+    <div class="visit">
+      <div class="card">
+        <h3>Find us</h3>
+        <dl>
+          <dt>Address</dt>
+          <dd>Ground Floor, Riaz Building, Service Road, Sanda Khurd, Lahore</dd>
+          <dt>Phone</dt>
+          <dd><a href="tel:+923188421992">0318 8421992</a></dd>
+          <dt>Opening hours</dt>
+          <dd>Please call to confirm today's timings.</dd>
+        </dl>
+        <p style="margin:26px 0 0"><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Innovodent+dental+clinic+Dr+Talal+%26+associates+Lahore" target="_blank" rel="noopener">Get directions</a></p>
+      </div>
+      <form class="card" id="book" novalidate>
+        <h3>Request an appointment</h3>
+        <label for="n">Your name</label>
+        <input id="n" name="n" autocomplete="name" required>
+        <label for="t">What do you need help with?</label>
+        <select id="t" name="t">
+          <option>Check-up</option>
+          <option>Tooth pain</option>
+          <option>Dental implants</option>
+          <option>Root canal treatment</option>
+          <option>Fixed braces</option>
+          <option>Filling</option>
+          <option>Scaling and cleaning</option>
+        </select>
+        <label for="d">Preferred day</label>
+        <input id="d" name="d" type="date">
+        <button class="btn" type="submit">Send request on WhatsApp</button>
+        <p class="hint" id="msg" role="status">Opens WhatsApp with your request written out, ready to send to the clinic.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>Innovodent Dental Clinic, Dr Talal &amp; Associates, Sanda Khurd, Lahore</span>
+    <span>Concept by <a href="https://pixolabsolutions.com">PixoLab Solutions</a></span>
+  </div>
+</footer>
+
+<div class="callbar"><a class="btn" href="tel:+923188421992">Call the clinic</a></div>
+
+<script>
+document.getElementById('book').addEventListener('submit',function(e){
+  e.preventDefault();
+  var n=document.getElementById('n'),msg=document.getElementById('msg');
+  if(!n.value.trim()){msg.textContent='Add your name so the clinic knows who is asking.';n.focus();return;}
+  var d=document.getElementById('d').value;
+  var text='Assalam o Alaikum, my name is '+n.value.trim()+'. I would like an appointment for: '+document.getElementById('t').value+(d?'. Preferred day: '+d:'')+'.';
+  window.open('https://wa.me/923188421992?text='+encodeURIComponent(text),'_blank','noopener');
+  msg.textContent='WhatsApp opened with your request. Press send there to finish.';
+});
+</script>
+</body>
+</html>
